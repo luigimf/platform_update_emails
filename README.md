@@ -4,6 +4,8 @@ Two one-off broadcast emails announcing the updated Castillians platform for eng
 
 Jira epic: **SD-3725**
 
+> **On hold: do not pick up yet.** Likely February 2027, once the January parallel run has gone well and the emails have been presented to and confirmed by the team in the product meeting.
+
 | Email | Audience | Template |
 |---|---|---|
 | Engineers: "A new timesheet is coming to your dashboard" | Every engineer with GT Status = Vetted | `emails/18-platform-update-engineers.html` |
