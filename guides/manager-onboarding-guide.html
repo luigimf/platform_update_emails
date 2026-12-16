@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manager guide — Getting started</title>
+<link rel="stylesheet" href="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/tokens/fonts.css">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #EDEDED; font-family: "Montserrat", Arial, sans-serif; color: #141313; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bar { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid #E5E5E5; }
+  .bar__in { max-width: 794px; margin: 0 auto; padding: 0 20px; height: 66px; display: flex; align-items: center; gap: 16px; }
+  .bar__in img { height: 22px; }
+  .bar__t { font-family: "Bricolage Grotesque", sans-serif; font-weight: 600; font-size: 15px; color: #787878; flex: 1; }
+  .btn { height: 40px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 4px; background: #141313; color: #fff; text-decoration: none; font-family: "Bricolage Grotesque", sans-serif; font-weight: 600; font-size: 15px; }
+  .sheet { width: 210mm; height: 297mm; margin: 28px auto; background: #fff; position: relative; overflow: hidden; padding: 18mm 18mm 16mm; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .sheet::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: #D01329; }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .top img { height: 20px; }
+  .tag { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #787878; }
+  h1 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 8mm 0 3mm; max-width: 160mm; }
+  h1 span { color: inherit; }
+  .lead { font-size: 13px; line-height: 1.6; color: #555; max-width: 145mm; margin: 0; }
+  .alert { margin: 7mm 0 0; display: flex; gap: 14px; padding: 16px 18px; background: #FDF2F3; border: 1px solid #F5C6CC; border-left: 4px solid #D01329; border-radius: 8px; }
+  .alert__ic { flex: none; width: 26px; height: 26px; border-radius: 50%; background: #D01329; color: #fff; font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+  .alert b.h { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 16px; margin-bottom: 3px; }
+  .alert p { margin: 0; font-size: 12px; line-height: 1.6; }
+  .steps { margin-top: 8mm; display: flex; flex-direction: column; gap: 5mm; }
+  .step { display: grid; grid-template-columns: 34px 1fr; gap: 14px; }
+  .num { width: 34px; height: 34px; border-radius: 50%; border: 1px solid #E5E5E5; display: flex; align-items: center; justify-content: center; font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 15px; }
+  .step h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 19px; margin: 5px 0 4px; }
+  .step p { margin: 0; font-size: 12px; line-height: 1.6; color: #555; }
+  .step ul { margin: 6px 0 0; padding-left: 16px; font-size: 12px; line-height: 1.6; color: #555; }
+  .step b { color: #141313; }
+  .link { display: inline-block; margin-top: 6px; font-size: 11px; font-weight: 600; color: #141313; border: 1px solid #E5E5E5; border-radius: 12px; padding: 3px 10px; }
+  .shot { display: block; width: 100%; max-width: 100mm; margin-top: 10px; border-radius: 12px; border: 1px solid #E5E5E5; }
+  .foot { position: absolute; left: 18mm; right: 18mm; bottom: 12mm; display: flex; justify-content: space-between; font-size: 9.5px; color: #9A9A9A; border-top: 1px solid #E5E5E5; padding-top: 4mm; }
+  .help { margin-top: 9mm; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { border: 1px solid #E5E5E5; border-radius: 12px; padding: 14px 16px; }
+  .card .k { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #787878; }
+  .card .v { margin-top: 6px; font-family: "Bricolage Grotesque", sans-serif; font-size: 15px; font-weight: 600; }
+  .card .s { margin-top: 2px; font-size: 11px; color: #787878; }
+  @media print { body { background: #fff; } .bar { display: none; } .sheet { margin: 0; box-shadow: none; page-break-after: always; } }
+  @media screen and (max-width: 820px) { .sheet { width: 100%; height: auto; margin: 0 0 12px; padding: 28px 20px 70px; } h1 { font-size: 30px; } .help { grid-template-columns: 1fr; } }
+  .roles { margin-top: 8px; width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  .roles td { border-top: 1px solid #E5E5E5; padding: 7px 8px 7px 0; vertical-align: top; color: #555; line-height: 1.5; }
+  .roles td:first-child { width: 22mm; font-weight: 600; color: #141313; }
+  .alert.note { background: #FFF8E6; border-color: #F6DFA3; border-left-color: #F6BD2A; }
+  .alert.note .alert__ic { background: #F6BD2A; color: #141313; }
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="bar__in">
+  <img src="https://app.castillians.com/assets/castillians-logo.png" alt="Castillians">
+  <span class="bar__t">Manager guide · Getting started</span>
+  <a class="btn" href="castillians-manager-onboarding-guide.pdf" download>Download PDF</a>
+</div></div>
+
+<!-- Page 1 -->
+<section class="sheet">
+  <div class="top"><img src="https://app.castillians.com/assets/castillians-logo.png" alt="Castillians"><span class="tag">Manager guide</span></div>
+  <h1>Getting started with your <span>subscription</span></h1>
+  <p class="lead">How we set up your engineering capacity subscription, how you sign in to see it, and how you bring the rest of your team in, including the managers who approve your engineers’ performance reviews.</p>
+
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div>
+      <h2>Tell us who your account admin is</h2>
+      <p>Send us the <b>work email</b> of the person who will be your <b>account admin</b>. We set up your subscriptions and Virtual Benches on this account.</p>
+      <ul>
+        <li>There is always <b>one</b> account admin per organisation.</li>
+        <li>The admin owns the subscription and can invite and manage everyone else.</li>
+        <li>Use an address on your company’s email domain.</li>
+      </ul>
+    </div></div>
+
+    <div class="step"><div class="num">2</div><div>
+      <h2>We set up your subscription</h2>
+      <p>We create your subscription and Virtual Benches on the admin account, then send the admin an email to access it.</p>
+    </div></div>
+
+    <div class="step"><div class="num">3</div><div>
+      <h2>Sign in and view your benches</h2>
+      <p>The admin follows the link in the email, or signs in at <b>castillians.com/manager-login</b>. Your dashboard shows each Virtual Bench with your subscription usage, your engineers’ work logs and their performance.</p>
+      <span class="link">castillians.com/manager-login</span>
+      <img class="shot" src="../emails/assets/18-cli-benches.png" alt="A Virtual Bench card with capacity, subscription and usage">
+    </div></div>
+  </div>
+
+  <div style="margin-top:5mm"><div class="tag">Roles</div>
+      <table class="roles">
+        <tr><td>Admin</td><td>One per organisation. Sees every bench and the subscription; invites Managers and Viewers.</td></tr>
+        <tr><td>Manager</td><td>Manages the benches they’re added to and approves engineer performance reviews there. Can invite Viewers.</td></tr>
+        <tr><td>Viewer</td><td>View only, on the benches they’re added to.</td></tr>
+      </table>
+  </div>
+
+  <div class="foot"><span>Castillians · Manager guide</span><span>1 / 2</span></div>
+</section>
+
+<!-- Page 2 -->
+<section class="sheet">
+  <div class="top"><img src="https://app.castillians.com/assets/castillians-logo.png" alt="Castillians"><span class="tag">Manager guide</span></div>
+
+  <div class="steps" style="margin-top:10mm">
+    <div class="step"><div class="num">4</div><div>
+      <h2>Invite your team</h2>
+      <p>Open a Virtual Bench. Under <b>Organisation members with access</b>, use <b>Add an existing member</b> for colleagues who already have an account, or <b>Invite a new member</b> to invite someone by their work email.</p>
+      <p style="margin-top:6px">In the invite form, tick the <b>benches</b> they need, choose <b>Manager</b> or <b>Viewer</b> for each, and click <b>Send Invite</b>. They get an email to sign up; existing members get access straight away.</p>
+      <img class="shot" src="assets/bench-members.png" alt="A Virtual Bench's members with access, with Add an existing member and Invite a new member">
+        <img class="shot" src="../emails/assets/18-cli-invite.png" alt="Invite form: bench access and role">
+      
+    </div></div>
+  </div>
+
+  <div class="alert">
+    <div class="alert__ic">!</div>
+    <div>
+      <b class="h">Add your review approvers to the bench</b>
+      <p>Anyone who will be <b>approving engineer performance reviews</b> must be added to that Virtual Bench as a <b>Manager</b>. The admin adds them with <b>Add an existing member</b>, or invites them with <b>Invite a new member</b>, on that bench before reviews are due. Viewers can’t approve reviews.</p>
+    </div>
+  </div>
+
+  <div class="help">
+    <div class="card"><div class="k">First step</div><div class="v">Send us your admin’s email</div><div class="s">We set up your subscriptions on that account.</div></div>
+    <div class="card"><div class="k">Questions</div><div class="v">brand@castillians.com</div><div class="s">We’re happy to help you get set up.</div></div>
+  </div>
+
+  <div class="foot"><span>Names of people, companies and brands in the images are fictional.</span><span>2 / 2</span></div>
+</section>
+
+</body>
+</html>

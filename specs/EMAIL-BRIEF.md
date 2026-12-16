@@ -10,7 +10,8 @@ Epic: SD-3725. Stories cite the sections below by number.
 | Subject | A new timesheet is coming to your Castillians dashboard | Our platform is now built for engineering capacity subscriptions |
 | Preview text | Log your hours with a short description of the work you've done. | Virtual Benches, subscription usage, work logs and performance, all in your manager dashboard. |
 | Reply-to | humancapital@castillians.com | brand@castillians.com |
-| CTA button | Go to Your Dashboard → https://castillians.com/login | None |
+| CTA button | Go to Your Dashboard → https://castillians.com/login; quick links Work Log → /work-log, Invoices → /invoices | None |
+| Deadline notice | Hours must be logged by the last day of the calendar month or they are not paid for that month | None |
 | Illustrations | 3 | 4 |
 | Personalisation | None | None |
 
