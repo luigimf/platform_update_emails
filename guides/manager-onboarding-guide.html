@@ -19,14 +19,14 @@
   .top { display: flex; justify-content: space-between; align-items: center; }
   .top img { height: 20px; }
   .tag { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #787878; }
-  h1 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 10mm 0 4mm; max-width: 160mm; }
+  h1 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; margin: 8mm 0 3mm; max-width: 160mm; }
   h1 span { color: inherit; }
   .lead { font-size: 13px; line-height: 1.6; color: #555; max-width: 145mm; margin: 0; }
   .alert { margin: 7mm 0 0; display: flex; gap: 14px; padding: 16px 18px; background: #FDF2F3; border: 1px solid #F5C6CC; border-left: 4px solid #D01329; border-radius: 8px; }
   .alert__ic { flex: none; width: 26px; height: 26px; border-radius: 50%; background: #D01329; color: #fff; font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center; }
   .alert b.h { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 16px; margin-bottom: 3px; }
   .alert p { margin: 0; font-size: 12px; line-height: 1.6; }
-  .steps { margin-top: 8mm; display: flex; flex-direction: column; gap: 6mm; }
+  .steps { margin-top: 8mm; display: flex; flex-direction: column; gap: 5mm; }
   .step { display: grid; grid-template-columns: 34px 1fr; gap: 14px; }
   .num { width: 34px; height: 34px; border-radius: 50%; border: 1px solid #E5E5E5; display: flex; align-items: center; justify-content: center; font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 15px; }
   .step h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 19px; margin: 5px 0 4px; }
@@ -34,7 +34,7 @@
   .step ul { margin: 6px 0 0; padding-left: 16px; font-size: 12px; line-height: 1.6; color: #555; }
   .step b { color: #141313; }
   .link { display: inline-block; margin-top: 6px; font-size: 11px; font-weight: 600; color: #141313; border: 1px solid #E5E5E5; border-radius: 12px; padding: 3px 10px; }
-  .shot { display: block; width: 100%; max-width: 128mm; margin-top: 10px; border-radius: 12px; border: 1px solid #E5E5E5; }
+  .shot { display: block; width: 100%; max-width: 100mm; margin-top: 10px; border-radius: 12px; border: 1px solid #E5E5E5; }
   .foot { position: absolute; left: 18mm; right: 18mm; bottom: 12mm; display: flex; justify-content: space-between; font-size: 9.5px; color: #9A9A9A; border-top: 1px solid #E5E5E5; padding-top: 4mm; }
   .help { margin-top: 9mm; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .card { border: 1px solid #E5E5E5; border-radius: 12px; padding: 14px 16px; }
@@ -84,8 +84,16 @@
       <h2>Sign in and view your benches</h2>
       <p>The admin follows the link in the email, or signs in at <b>castillians.com/manager-login</b>. Your dashboard shows each Virtual Bench with your subscription usage, your engineers’ work logs and their performance.</p>
       <span class="link">castillians.com/manager-login</span>
-      <img class="shot" style="max-width:100mm" src="../emails/assets/18-cli-benches.png" alt="A Virtual Bench card with capacity, subscription and usage">
+      <img class="shot" src="../emails/assets/18-cli-benches.png" alt="A Virtual Bench card with capacity, subscription and usage">
     </div></div>
+  </div>
+
+  <div style="margin-top:5mm"><div class="tag">Roles</div>
+      <table class="roles">
+        <tr><td>Admin</td><td>One per organisation. Sees every bench and the subscription; invites Managers and Viewers.</td></tr>
+        <tr><td>Manager</td><td>Manages the benches they’re added to and approves engineer performance reviews there. Can invite Viewers.</td></tr>
+        <tr><td>Viewer</td><td>View only, on the benches they’re added to.</td></tr>
+      </table>
   </div>
 
   <div class="foot"><span>Castillians · Manager guide</span><span>1 / 2</span></div>
@@ -100,15 +108,9 @@
       <h2>Invite your team</h2>
       <p>Open a Virtual Bench. Under <b>Organisation members with access</b>, use <b>Add an existing member</b> for colleagues who already have an account, or <b>Invite a new member</b> to invite someone by their work email.</p>
       <p style="margin-top:6px">In the invite form, tick the <b>benches</b> they need, choose <b>Manager</b> or <b>Viewer</b> for each, and click <b>Send Invite</b>. They get an email to sign up; existing members get access straight away.</p>
-      <div style="display:flex;gap:10px;align-items:flex-start;margin-top:10px">
-        <img class="shot" style="flex:1.68;min-width:0;margin-top:0" src="assets/bench-members.png" alt="A Virtual Bench's members with access, with Add an existing member and Invite a new member">
-        <img class="shot" style="flex:1.75;min-width:0;margin-top:0" src="../emails/assets/18-cli-invite.png" alt="Invite form: bench access and role">
-      </div>
-      <table class="roles">
-        <tr><td>Admin</td><td>One per organisation. Sees every bench and the subscription; invites Managers and Viewers.</td></tr>
-        <tr><td>Manager</td><td>Manages the benches they’re added to and approves engineer performance reviews there. Can invite Viewers.</td></tr>
-        <tr><td>Viewer</td><td>View only, on the benches they’re added to.</td></tr>
-      </table>
+      <img class="shot" src="assets/bench-members.png" alt="A Virtual Bench's members with access, with Add an existing member and Invite a new member">
+        <img class="shot" src="../emails/assets/18-cli-invite.png" alt="Invite form: bench access and role">
+      
     </div></div>
   </div>
 
